@@ -2,26 +2,29 @@
 
 **Founder of Axionik · Full-Stack Software Engineer · Applied AI & Automation**
 
-I build software products and practical digital solutions for businesses, from product discovery and application development to backend engineering and cloud deployment.
+I develop websites, mobile apps, custom software and practical AI integrations for businesses and product teams.
 
-[Axionik](https://axionik.friendsbook.co.in) · [Portfolio](https://akshatsharma.me) · [LinkedIn](https://www.linkedin.com/in/akshat-sharma-2a284a249/)
+[Axionik](https://axionik.friendsbook.co.in) · [Personal portfolio](https://akshatsharma.me) · [LinkedIn](https://www.linkedin.com/in/akshat-sharma-2a284a249/) · [Company page](https://www.linkedin.com/company/axionik-friendsbook/)
 
-## About Axionik
+## Axionik | Selected web portfolio
 
-Axionik is a founder-led software development and AI solutions studio. We help founders, startups and businesses develop websites, web applications, mobile apps, AI-powered workflows and custom software.
+| Project | Focus | Explore |
+| --- | --- | --- |
+| **SG Chocochii & Packers** | Premium gifting catalog, bespoke customization and WhatsApp ordering journeys. | [Live website](https://akshattermux.github.io/SP-Chochochii/) · [Source](https://github.com/Akshattermux/SP-Chochochii) |
+| **Sushil Interior** | Kitchen product catalog, interactive drawer configurator, visualization and estimate tools. | [Live website](https://akshattermux.github.io/Sushil-Interior/) · [Source](https://github.com/Akshattermux/Sushil-Interior) |
+| **Velocity Cars** | Website for an automotive repair and service business. | [Source](https://github.com/Akshattermux/Velocity-Cars) |
+| **IIMT College Website** | Earlier education-focused multipage frontend prototype. | [Live prototype](https://akshattermux.github.io/IIMT-college-webs/) · [Source](https://github.com/Akshattermux/IIMT-college-webs) |
 
-## Selected engineering work
+## Products and applied AI
 
 | Project | Focus | Technologies |
 | --- | --- | --- |
-| **[FriendsBook](https://friendsbook.co.in)** | Social networking product with real-time messaging, posts, notifications and media sharing. | React Native, Node.js, Express, PostgreSQL, Socket.IO, cloud infrastructure |
-| **[Axelion LLM](https://github.com/Akshattermux/Axelion-LLM)** | Experimental decoder-only language model, training and evaluation pipelines. | Python, PyTorch, Transformers |
-| **[Film Index](https://github.com/Akshattermux/filmindex-movie-recommendation)** | Explainable content-based recommendations across 4,803 films. Includes a reproducible training pipeline and a Streamlit interface. | Python, Pandas, scikit-learn, Streamlit |
-| **[Velocity Cars](https://github.com/Akshattermux/Velocity-Cars)** | Business website developed for an automotive service client. | Web development |
-| **[ChessMaster](https://github.com/Akshattermux/ChessMaster)** | Cross-platform mobile application project. | React Native, Expo |
-| **[Chat App](https://github.com/Akshattermux/Chat-App)** | Real-time web messaging proof of concept. | Node.js, Express, Socket.IO |
+| **[FriendsBook](https://friendsbook.co.in)** | Independently developed social networking product with messaging, posts and media sharing. | React Native, Node.js, Express, PostgreSQL, Socket.IO |
+| **[Axelion LLM](https://github.com/Akshattermux/Axelion-LLM)** | Experimental decoder-only language model and training/evaluation pipelines. | Python, PyTorch |
+| **[Film Index](https://github.com/Akshattermux/filmindex-movie-recommendation)** | Explainable content-based recommendations across 4,803 films. | Python, Pandas, scikit-learn, Streamlit |
+| **[ChessMaster](https://github.com/Akshattermux/ChessMaster)** | Cross-platform chess application project with local game history and statistics. | React Native, Expo, TypeScript, chess.js |
 
-FriendsBook is an independently developed product. Axelion LLM is an active research initiative; the other listed repositories demonstrate engineering work at different stages of maturity.
+The above projects represent a mix of live website implementations, independent products, and experimental projects at different stages of development.
 
 ## Engineering capabilities
 
@@ -30,16 +33,14 @@ FriendsBook is an independently developed product. Axelion LLM is an active rese
 | Web and mobile | JavaScript, TypeScript, React, React Native, Expo, responsive UI development |
 | Backend and data | Node.js, Express, REST APIs, PostgreSQL, MongoDB, SQLite, real-time systems |
 | Applied AI | Python, PyTorch, scikit-learn, Pandas, recommendation systems, LLM research and AI integration |
-| Infrastructure | AWS, Linux, Nginx, Git, Docker, deployment and server administration |
+| Infrastructure | AWS, Linux, Nginx, Git, Docker and deployment |
 | Hardware exploration | C/C++, ESP32, Arduino, robotics and IoT |
 
 ## Work with Axionik
 
-If you are developing a new product, modernizing a website, building a mobile app or exploring AI automation for your business, let's discuss your requirements.
+Axionik is a founder-led software development and AI automation studio. We work with businesses to scope, design, build and maintain digital solutions, with on-site consultation where practical and remote collaboration.
 
-**Website:** [axionik.friendsbook.co.in](https://axionik.friendsbook.co.in)  
-**Portfolio:** [akshatsharma.me](https://akshatsharma.me)  
-**LinkedIn:** [Akshat Sharma](https://www.linkedin.com/in/akshat-sharma-2a284a249/)
+[Discuss your project](https://axionik.friendsbook.co.in) · [Explore the agency portfolio](https://akshatsharma.me)
 
 ---
 
